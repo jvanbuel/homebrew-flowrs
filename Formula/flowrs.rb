@@ -1,20 +1,20 @@
 class Flowrs < Formula
   desc "Flowrs is a Terminal User Interface (TUI) for Apache Airflow"
   homepage "https://github.com/jvanbuel/flowrs"
-  version "0.18.4"
+  version "0.18.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "e63135e5200afb79e4e62fdb976c33b31120bb33865d26a5e5696e9019f41dc4"
+      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "a9663e6311ee4fbd9738a41beb28e6277e64c0b0d97f399947f914d2ea8c20cf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "e967ad5dba8d27fcc887b397c70924bdd947b5c565325ac574448ee565d718db"
+      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "7e06f3c8bb32d70f96b8209c0796a9c649cfae46add25e22de3e91f77284cdd4"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "78368819a09a31170c21f85b80fc138dc7b08b8e06edd086079775ffb785db4a"
+    url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "8fa28080e87571e2fdd95d82e6f1c6f07b2cd3e1d6e12dfa3e93b33af8717f71"
   end
   license "MIT"
 
