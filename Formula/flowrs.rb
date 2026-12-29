@@ -1,20 +1,20 @@
 class Flowrs < Formula
   desc "A terminal UI for Apache Airflow: monitor, inspect and manage DAGs, runs, tasks and logs across self-hosted Airflow, MWAA, Cloud Composer and Astronomer"
   homepage "https://github.com/jvanbuel/flowrs"
-  version "0.18.11"
+  version "0.19.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.11/flowrs-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "d0b7c6435ed567bc22e78fab1c757049b4fe8dcc03870528c21d893be0d919b0"
+      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.19.0/flowrs-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "6a326feb3e63ddf87df0041069984f4e1aa6d3479f33a5ac07d3d7dc4894da6c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.11/flowrs-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "ab5875ffd6bfc64583119b8426d40f8a2afd94b377bf8311484b28d2c17b89b0"
+      url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.19.0/flowrs-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "4132d8d1d75d3da2e71299ee144e9e3ae668691bb81ac00d564bf8f908347574"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.11/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "5207bc6a9876b4902f58c8294d0d1553d8b1b27f07cd9915783a53ec10049d0e"
+    url "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.19.0/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "261c02d61204c7862393995aca4d1c437218fe30bea27fe2948ff1c7c59b8ac4"
   end
   license "MIT"
 
